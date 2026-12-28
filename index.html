@@ -45,7 +45,7 @@
       <a class="scroll" href="#countdown">SCROLL TO EXPLORE ↓</a>
     </section>
 
-    <section class="countdown-section" id="countdown">
+    <section class="countdown-section" id="countdown" aria-labelledby="heading-countdown">
       <p class="eyebrow">THE DAYS UNTIL WE SAY “I DO”</p>
       <div class="countdown" aria-live="polite">
         <div><strong id="days">—</strong><span>Days</span></div>
@@ -58,7 +58,7 @@
       </div>
     </section>
 
-    <section class="story section" id="story">
+    <section class="story section" id="story" aria-labelledby="heading-story">
       <div class="section-label">01 — THE BEGINNING</div>
       <div class="story-grid">
         <div class="story-visual">
@@ -82,11 +82,11 @@
       </div>
     </section>
 
-    <section class="gallery section" id="gallery">
+    <section class="gallery section" id="gallery" aria-labelledby="heading-gallery">
       <div class="section-label">01B — OUR MOMENTS</div>
       <p class="eyebrow">ENGAGEMENT ALBUM</p>
-      <h2>Our photo book</h2>
-      <p class="intro">A collection of our favourite memories together. Tap the book to open and flip through.</p>
+      <h2 id="heading-gallery">Our photo book</h2>
+      <p class="subheading">A collection of our favourite memories together. Tap the book to open and flip through.</p>
 
       <div class="album-wrap">
         <button class="photo-book" id="open-book" type="button" aria-label="Open Lyden and Mishke engagement photo book">
@@ -122,11 +122,11 @@
       </div>
     </div>
 
-    <section class="details section" id="details">
+    <section class="details section" id="details" aria-labelledby="heading-details">
       <div class="section-label">02 — SAVE THE DATE</div>
       <p class="eyebrow">THE WEDDING</p>
-      <h2>A day to remember</h2>
-      <p class="intro">A gathering filled with love, laughter, happy tears and the start of our next chapter.</p>
+      <h2 id="heading-details">A day to remember</h2>
+      <p class="subheading">A gathering filled with love, laughter, happy tears, and the start of our next chapter.</p>
       <div class="detail-cards">
         <article>
           <span class="card-icon">✧</span>
@@ -170,11 +170,11 @@
       </div>
     </section>
 
-    <section class="stay section" id="stay">
+    <section class="stay section" id="stay" aria-labelledby="heading-stay">
       <div class="section-label">04 — MAKE A WEEKEND OF IT</div>
       <p class="eyebrow">ACCOMMODATION</p>
-      <h2>Stay a little longer</h2>
-      <p class="intro">If you're travelling to celebrate with us, here's a helpful starting point for planning your stay around Gansbaai.</p>
+      <h2 id="heading-stay">Stay a little longer</h2>
+      <p class="subheading">Planning your stay around De Uijlenes and Gansbaai in the Western Cape.</p>
       <div class="stay-panel">
         <div>
           <span class="eyebrow">OUR VENUE</span>
@@ -195,7 +195,7 @@
       <div class="section-label">05 — THE CELEBRATION</div>
       <p class="eyebrow">WEDDING DAY</p>
       <h2>Our day, together</h2>
-      <p class="intro">A little glimpse of how the day may unfold. Final timings will be confirmed closer to the wedding.</p>
+      <p class="subheading">A glimpse of how Saturday, 26 June 2027 will unfold—final timings to be confirmed.</p>
       <div class="schedule-list">
         <div><time>14:30</time><span>Guest arrival</span><i>✦</i></div>
         <div><time>15:00</time><span>The ceremony</span><i>♡</i></div>
@@ -206,11 +206,11 @@
       </div>
     </section>
 
-    <section class="rsvp section" id="rsvp">
+    <section class="rsvp section" id="rsvp" aria-labelledby="heading-rsvp">
       <div class="rsvp-inner">
         <div class="section-label">06 — PLEASE REPLY</div>
         <p class="eyebrow">WE SAVED YOU A SEAT</p>
-        <h2>Will you join us?</h2>
+        <h2 id="heading-rsvp">Will you join us?</h2>
         <p>It wouldn't be the same without you. Kindly let us know if you'll be celebrating with us.</p>
 
         <form id="rsvp-form" action="https://formspree.io/f/xyejkyvp" method="POST">
@@ -242,17 +242,20 @@
           <label for="message">Message for the couple</label>
           <textarea id="message" name="Message for the couple"></textarea>
 
-          <button type="submit">Send your RSVP ♡</button>
+                <label for="song">Song that gets you on the dancefloor</label>
+      <input type="text" id="song" name="Song request" placeholder="Optional">
+
+      <button type="submit">Send your RSVP ♡</button>
         </form>
 
         <p>Please reply by <strong>date to be confirmed</strong>.</p>
       </div>
     </section>
 
-    <section class="faq section" id="faq">
+    <section class="faq section" id="faq" aria-labelledby="heading-faq">
       <div class="section-label">07 — THE LITTLE DETAILS</div>
       <p class="eyebrow">GOOD TO KNOW</p>
-      <h2>Frequently asked</h2>
+      <h2 id="heading-faq">Frequently asked</h2>
       <div class="faq-list">
         <details>
           <summary>Can I bring a plus-one? <span>＋</span></summary>
@@ -286,6 +289,18 @@
       <p class="eyebrow">YOUR PRESENCE IS OUR PRESENT</p>
       <h2>Gifts &amp; good wishes</h2>
       <p>Having you with us is the greatest gift. If you'd still like to bless us with something, registry or gifting details will be shared here when ready.</p>
+      <div class="knot-registry-grid">
+        <div class="knot-card">
+          <h3>Honeymoon Fund</h3>
+          <p>Help us plan our first trip as a married couple.</p>
+          <a class="knot-pill-link" href="#rsvp">Details coming soon</a>
+        </div>
+        <div class="knot-card">
+          <h3>Our Home</h3>
+          <p>Contributions toward furnishing our future together.</p>
+          <a class="knot-pill-link" href="#rsvp">Details coming soon</a>
+        </div>
+      </div>
     </section>
   </main>
 

@@ -542,11 +542,75 @@ h2 em {
   content: "";
 }
 
-.timeline b {
+ .timeline b {
   color: var(--olive);
   font-family: var(--ui);
   font-size: .65rem;
   letter-spacing: .12em;
 }
 
-.timeline span
+.timeline span {
+  color: var(--ink-muted);
+}
+/* === KNOT HUB START === */
+.knot-registry-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+.knot-card {
+  padding: 1.4rem;
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  text-align: left;
+}
+.knot-card h3 {
+  margin: 0 0 .35rem;
+  font-family: var(--serif);
+  font-size: 1.25rem;
+}
+.knot-card p {
+  margin: 0 0 .8rem;
+  font-size: .92rem;
+  color: var(--ink-muted);
+}
+.knot-pill-link {
+  display: inline-block;
+  padding: .45rem .9rem;
+  border: 1px solid var(--olive);
+  border-radius: 999px;
+  font-family: var(--ui);
+  font-size: .72rem;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+.knot-pill-link:hover {
+  background: var(--olive);
+  color: var(--cream);
+}
+/* === KNOT HUB END === */
+
+/* === EDITORIAL STRUCTURE START === */
+.subheading {
+  margin: -.55rem auto 2rem;
+  max-width: 60ch;
+  font-family: var(--serif);
+  font-size: clamp(1.05rem, 1.8vw, 1.3rem);
+  font-style: italic;
+  line-height: 1.5;
+  color: var(--ink-muted);
+}
+.schedule .subheading,
+.rsvp .subheading {
+  color: rgba(248, 239, 225, .86);
+}
+.gifts .subheading {
+  color: var(--espresso);
+}
+section[id] {
+  scroll-margin-top: 5.5rem;
+}
+/* === EDITORIAL STRUCTURE END === */
